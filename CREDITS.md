@@ -1,0 +1,16 @@
+# Identitate vizuală și credite
+
+## Autor și surse
+
+- Adrian Marinescu · ETAMADE — autorul atelierului „Introducere în utilizarea GitHub pentru educație”, Conferința CDA 2026, Universitatea de Vest din Timișoara.
+- ETAMADE: https://etamade.ro/ și https://github.com/etamade-com/website. Sigla și simbolul sculptural provin din identitatea vizuală ETAMADE. Tema utilizează fonturile de sistem, fără a distribui fișiere de font.
+- CDA–UVT: https://cda.uvt.ro/conferinta-cda-2026/. Sigla originală este stocată în `docs/assets/brand/cda-logo.webp`. Sursa oficială: https://cda.uvt.ro/wp-content/uploads/2022/11/cropped-Logo-CDA-03-1.png. Accentele albastre și aurii sunt inspirate din identitatea vizuală CDA și nu constituie o specificație oficială de brand.
+- Referințele pedagogice sunt indicate în materialele respective și în [bibliografie](05-resurse/bibliografie.md).
+
+## Licențe și drepturi
+
+Codul original este licențiat [MIT](LICENSE), iar materialele didactice originale [CC BY 4.0](LICENSE-CONTENT.md).
+
+Drepturile asupra siglelor, mărcilor și materialelor terților aparțin titularilor. Aceste elemente sunt excluse din licențele proiectului. Reutilizați aceste elemente numai în condițiile permise de lege. Nu prezentați materialele adaptate drept resurse aprobate de ETAMADE, CDA ori UVT și nu sugerați o afiliere inexistentă.
+
+Acesta este suportul atelierului, nu site-ul oficial al conferinței sau al universității.
